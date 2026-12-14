@@ -1,0 +1,19 @@
+# Virtual environment
+.venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Datasets (downloaded, too large for Git)
+data/
+
+# Trained models (e.g. from Kaggle)
+models/
+
+# Editor / OS files
+.vscode/
+Thumbs.db

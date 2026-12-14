@@ -1,2 +1,6 @@
-# academic-keyword-extractor-nita-mario
-Automatic keyword extraction from research paper abstracts
+# Academic Paper Keyword Extractor
+
+A system that automatically extracts keywords and key phrases from research paper abstracts.
+
+## Status
+Work in progress.
