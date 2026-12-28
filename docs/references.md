@@ -26,6 +26,11 @@ Sources used in this project. Each entry says what it was used for.
   Implementation: yake (https://github.com/LIAAD/yake).
 - **TextRank**: R. Mihalcea and P. Tarau, "TextRank: Bringing Order into Texts", EMNLP 2004.
   Implementation: pytextrank (https://github.com/DerwenAI/pytextrank).
+- **KeyBERT**: M. Grootendorst, "KeyBERT: Minimal keyword extraction with BERT", 2020.
+  https://github.com/MaartenGr/KeyBERT
+  Embedding model: sentence-transformers/all-MiniLM-L6-v2 (Hugging Face).
+- **MMR**: J. Carbonell and J. Goldstein, "The Use of MMR, Diversity-Based Reranking for
+  Reordering Documents and Producing Summaries", SIGIR 1998.
 
 ## Libraries and documentation
 

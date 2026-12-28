@@ -8,3 +8,6 @@ scikit-learn==1.10.0
 rake-nltk==1.0.6
 yake==0.7.3
 pytextrank==3.3.0
+keybert==0.9.0
+sentence-transformers==6.3.0
+torch==2.16.0
