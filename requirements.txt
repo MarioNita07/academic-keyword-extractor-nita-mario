@@ -7,3 +7,4 @@ nltk==3.10.4
 scikit-learn==1.10.0
 rake-nltk==1.0.6
 yake==0.7.3
+pytextrank==3.3.0

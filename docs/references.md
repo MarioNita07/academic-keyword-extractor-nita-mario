@@ -24,6 +24,8 @@ Sources used in this project. Each entry says what it was used for.
   "YAKE! Keyword Extraction from Single Documents Using Multiple Local Features",
   Information Sciences, 2020.
   Implementation: yake (https://github.com/LIAAD/yake).
+- **TextRank**: R. Mihalcea and P. Tarau, "TextRank: Bringing Order into Texts", EMNLP 2004.
+  Implementation: pytextrank (https://github.com/DerwenAI/pytextrank).
 
 ## Libraries and documentation
 
