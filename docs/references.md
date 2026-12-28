@@ -12,9 +12,29 @@ Sources used in this project. Each entry says what it was used for.
   "Keyphrase Extraction as Sequence Labeling Using Contextualized Embeddings", ECIR 2020
   (arXiv:1910.08840).
 
+## Methods
+
+- **Survey / TF-IDF baseline / evaluation**: K. S. Hasan and V. Ng, "Automatic Keyphrase
+  Extraction: A Survey of the State of the Art", ACL 2014.
+  TF-IDF as the standard baseline; noun phrases as candidates; Precision / Recall / F1@k.
+- **RAKE**: S. Rose, D. Engel, N. Cramer and W. Cowley, "Automatic Keyword Extraction
+  from Individual Documents", in *Text Mining: Applications and Theory*, Wiley, 2010.
+  Implementation: rake-nltk (https://github.com/csurfer/rake-nltk).
+- **YAKE**: R. Campos, V. Mangaravite, A. Pasquali, A. Jorge, C. Nunes and A. Jatowt,
+  "YAKE! Keyword Extraction from Single Documents Using Multiple Local Features",
+  Information Sciences, 2020.
+  Implementation: yake (https://github.com/LIAAD/yake).
+
 ## Libraries and documentation
 
 - **Hugging Face Datasets**, loading local and remote JSON files:
   https://huggingface.co/docs/datasets/loading
   Used to load the Inspec `.jsonl` files directly, because the dataset's loading script
   is not supported by recent versions of the library.
+- **spaCy**, Linguistic Features (POS tags, noun chunks): https://spacy.io/usage/linguistic-features
+  Text analysis and candidate phrase generation.
+- **scikit-learn**, TfidfVectorizer:
+  https://scikit-learn.org/stable/modules/generated/sklearn.feature_extraction.text.TfidfVectorizer.html
+  IDF values for the TF-IDF method.
+- **NLTK**, Porter stemmer and stopwords: https://www.nltk.org
+  Normalization in the evaluation; stopword list used by RAKE.
