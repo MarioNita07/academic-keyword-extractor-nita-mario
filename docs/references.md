@@ -45,3 +45,15 @@ Sources used in this project. Each entry says what it was used for.
   IDF values for the TF-IDF method.
 - **NLTK**, Porter stemmer and stopwords: https://www.nltk.org
   Normalization in the evaluation; stopword list used by RAKE.
+
+## Example abstracts (examples/)
+
+Abstracts from outside Inspec, used to test the command-line interface on other domains.
+
+- `abstract_computer_science.txt`: "Four Candidates Suffice in Small Electorates: Condorcet
+  Winning Sets with Few Rankings or Few Voters", arXiv:2612.44599, https://arxiv.org/abs/2612.44599
+- `abstract_physics.txt`: "Percolation and Hidden Structural Transitions in Amorphous Silicon",
+  arXiv:2612.45105, https://arxiv.org/abs/2612.45105
+- `abstract_statistics.txt`: "Minimum description length estimation for stochastic processes:
+  resolvability on path space", arXiv:2612.45173, https://arxiv.org/abs/2612.45173
+  (copied from the PDF, to test the cleaning of line breaks and PDF artifacts)

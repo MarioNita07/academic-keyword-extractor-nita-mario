@@ -1,0 +1,23 @@
+Minimum description length estimation
+for stochastic processes: resolvability on
+path space
+Abstract: We develop a unified minimum description length (MDL)
+framework for statistical estimation from a single trajectory of a stochastic
+process. Our starting point is a general oracle inequality whose risk is
+measured by the Rényi divergence of order one half, defined directly
+through the Hellinger affinity. Unlike classical information-domination
+approaches, the result requires only one assumption: the model penalty
+satisfies the Kraft inequality at level one half.
+The proof relies on a Kraft-weighted uniform Chernoff argument on path
+space and avoids the resubstitution fallacy that arises naturally for datadependent likelihood estimators. The resulting theorem provides a common
+resolvability principle for a broad range of stochastic-process models.
+We derive explicit oracle inequalities for inhomogeneous Poisson processes, Cox processes, finite-state Markov chains and diffusion models. For
+each class, the associated Rényi geometry admits an explicit representation:
+an exact affinity identity for Poisson processes, its conditional counterpart
+for Cox processes, a Perron–Frobenius characterization for Markov chains,
+and a midpoint change-of-measure representation for diffusions.
+The framework further extends beyond countable model classes through
+hierarchical metric-entropy constructions, yielding adaptive estimators that
+attain minimax rates over Hölder classes without requiring prior knowledge
+of the underlying smoothness. Each closed-form identity is verified numerically. The algorithmic counterpart of the framework — exact computation
+over the quantised classes, compression redundancy, consistent family selection and a full benchmark campaign — is developed in a companion paper.
