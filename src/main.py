@@ -121,8 +121,8 @@ def build_argument_parser() -> argparse.ArgumentParser:
     input_group.add_argument("--text", help="the abstract, given directly as text")
     input_group.add_argument("--file", help="path to a .txt file that contains the abstract")
     extract_parser.add_argument(
-        "--methods", nargs="+", choices=METHOD_NAMES + ["all"], default="keybert_mmr",
-        help="onr or more methods, or all (default: keybert_mmr, best one on Inspec)",
+        "--methods", nargs="+", choices=METHOD_NAMES + ["all"], default=["keybert_mmr"],
+        help="one or more methods, or all (default: keybert_mmr, best one on Inspec)",
     )
     extract_parser.add_argument("--k", type=int, default=10, help="number of keyphrases (default: 10)")
 
