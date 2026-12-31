@@ -56,7 +56,8 @@ pip install -r requirements.txt
 ```
 
 The Inspec dataset, the KeyBERT embedding model and the NLTK resources are downloaded
-automatically the first time they are needed.
+automatically and cached the first time they are needed, so the first run needs an
+internet connection and takes longer.
 
 **Fine-tuned model (only for the `bert` method):** download `distilbert-inspec.zip`
 from the [model-v1 release](https://github.com/MarioNita07/academic-keyword-extractor-nita-mario/releases/tag/model-v1)
