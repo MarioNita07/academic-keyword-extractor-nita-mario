@@ -1,7 +1,12 @@
 """TextRank keyphrase extraction (pytextrank, a spaCy pipeline component)."""
 
 import spacy
-import pytextrank 
+import contextlib
+import io
+
+# pytextrank prints the path of its package when it is imported, so its output is redirected to an unused buffer.
+with contextlib.redirect_stdout(io.StringIO()):
+    import pytextrank # registers the "textrank" component in spaCy
 
 from preprocessing import clean_text, CANDIDATE_POS_TAGS, MAX_CANDIDATE_WORDS
 
