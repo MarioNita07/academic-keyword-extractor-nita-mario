@@ -9,7 +9,7 @@ import argparse
 import csv
 import os
 
-METHOD_NAMES = ["tfidf", "rake", "yake", "textrank", "keybert", "keybert_mmr"]
+METHOD_NAMES = ["tfidf", "rake", "yake", "textrank", "keybert", "keybert_mmr", "bert"]
 
 RESULTS_FILE = "results/evaluation_results.csv"
 
@@ -34,6 +34,9 @@ def get_extract_function(method_name: str):
     if method_name == "keybert_mmr":
         from keybert_extractor import extract_keyphrases_keybert_mmr
         return extract_keyphrases_keybert_mmr
+    if method_name == "bert":
+        from bert_extractor import extract_keyphrases_bert
+        return extract_keyphrases_bert
     raise ValueError ("Unknown method: " + method_name)
 
 def get_method_list(method_arguments: list[str]) -> list[str]:
