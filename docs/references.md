@@ -31,6 +31,9 @@ Sources used in this project. Each entry says what it was used for.
   Embedding model: sentence-transformers/all-MiniLM-L6-v2 (Hugging Face).
 - **MMR**: J. Carbonell and J. Goldstein, "The Use of MMR, Diversity-Based Reranking for
   Reordering Documents and Producing Summaries", SIGIR 1998.
+- **Keyphrase extraction as sequence labeling**: D. Sahrawat et al., "Keyphrase Extraction
+  as Sequence Labeling Using Contextualized Embeddings", ECIR 2020 (arXiv:1910.08840).
+  Model: distilbert-base-uncased (Hugging Face), fine-tuned with the transformers Trainer.
 
 ## Libraries and documentation
 
